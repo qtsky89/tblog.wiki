@@ -12,6 +12,11 @@ $ pip install --upgrade pip
 $ pip install django django-restframework
 ```
 
+## Django setting
+```shell
+$ django-admin startproject tblog_django
+```
+
 ## Current pip installed version
 ```shell
 $ pip freeze
