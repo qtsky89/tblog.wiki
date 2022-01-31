@@ -11,3 +11,12 @@ $ . /home1/irteam/tblog/bin/activate
 $ pip install --upgrade pip
 $ pip install django django-restframework
 ```
+
+## Current pip installed version
+```shell
+$ pip freeze
+asgiref==3.5.0
+Django==4.0.1
+django-restframework==0.0.1
+sqlparse==0.4.2
+```
