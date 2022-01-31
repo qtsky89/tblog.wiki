@@ -1,1 +1,13 @@
-d
+## Install
+```shell
+$ sudo yum -y install bzip2-devel libffi-devel openssl-devel
+$ wget https://www.python.org/ftp/python/3.9.10/Python-3.9.10.tgz
+$ tar -xzvf Python-3.9.10.tgz
+$ cd Python-3.9.10
+$ ./configure --with-ssl --enable-optimizations --prefix /home1/irteam/user/wonheejang/usr/local/python3.9.10
+$ make altinstall -j
+$ python3.9 -m venv /home1/irteam/tblog
+$ . /home1/irteam/tblog/bin/activate
+$ pip install --upgrade pip
+$ pip install django django-restframework
+```
